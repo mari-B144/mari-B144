@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=8B6CF6&center=true&vCenter=true&width=520&lines=Computer+Science+student+%40+FMI+Bucharest;C+%C2%B7+C%2B%2B+%C2%B7+Python+%C2%B7+Haskell+%C2%B7+JavaScript;Currently+looking+for+an+internship" alt="Computer Science student @ FMI Bucharest"></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=8B6CF6&center=true&vCenter=true&width=520&lines=Computer+Science+student+%40+FMI+Bucharest;" alt="Computer Science student @ FMI Bucharest"></a>
 </p>
 
 ### About me
